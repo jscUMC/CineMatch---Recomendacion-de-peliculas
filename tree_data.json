@@ -1,0 +1,106 @@
+{
+  "genres": [
+    { "id": 28,    "name": "Acción",         "icon": "💥", "color": "#E24B4A" },
+    { "id": 35,    "name": "Comedia",         "icon": "😄", "color": "#EF9F27" },
+    { "id": 27,    "name": "Terror",          "icon": "👻", "color": "#7F77DD" },
+    { "id": 18,    "name": "Drama",           "icon": "🎭", "color": "#378ADD" },
+    { "id": 10749, "name": "Romance",         "icon": "❤️", "color": "#D4537E" },
+    { "id": 878,   "name": "Ciencia Ficción", "icon": "🚀", "color": "#1D9E75" },
+    { "id": 16,    "name": "Animación",       "icon": "🎨", "color": "#BA7517" },
+    { "id": 53,    "name": "Suspenso",        "icon": "🔍", "color": "#639922" }
+  ],
+  "tree_questions": {
+    "28":    [
+      "¿Te gustan las películas con mucho combate cuerpo a cuerpo?",
+      "¿Prefieres acción con efectos especiales y explosiones?",
+      "¿Te gustan las películas de superhéroes?"
+    ],
+    "35":    [
+      "¿Prefieres comedias románticas?",
+      "¿Te gusta el humor negro o irónico?",
+      "¿Disfrutas las comedias con situaciones absurdas?"
+    ],
+    "27":    [
+      "¿Te gusta el terror psicológico?",
+      "¿Prefieres el terror sobrenatural sobre el slasher?",
+      "¿Disfrutas el horror con giros de guión inesperados?"
+    ],
+    "18":    [
+      "¿Te atraen los dramas históricos?",
+      "¿Prefieres dramas con temas sociales profundos?",
+      "¿Te gustan los dramas familiares?"
+    ],
+    "10749": [
+      "¿Prefieres el romance con finales felices?",
+      "¿Te gustan las historias de amor complicadas?",
+      "¿Disfrutas romances ambientados en épocas pasadas?"
+    ],
+    "878":   [
+      "¿Te gustan las películas de viajes espaciales?",
+      "¿Prefieres ciencia ficción distópica?",
+      "¿Te atrae la inteligencia artificial como tema?"
+    ],
+    "16":    [
+      "¿Prefieres animación para adultos?",
+      "¿Te gustan las películas animadas con mensajes profundos?",
+      "¿Disfrutas el anime japonés?"
+    ],
+    "53":    [
+      "¿Te gustan los thrillers de espionaje?",
+      "¿Prefieres el suspenso psicológico?",
+      "¿Te atraen los thrillers de crimen?"
+    ]
+  },
+  "question_profiles": {
+    "28": [
+      { "genres": [],       "keywords": [9715, 186154] },
+      { "genres": [],       "keywords": [1956, 4565]   },
+      { "genres": [878],    "keywords": [9715, 246564] }
+    ],
+    "35": [
+      { "genres": [10749],  "keywords": [9748, 10749]  },
+      { "genres": [],       "keywords": [10344, 3799]  },
+      { "genres": [],       "keywords": [9663, 256921] }
+    ],
+    "27": [
+      { "genres": [53],     "keywords": [10121, 165]   },
+      { "genres": [],       "keywords": [12554, 11322] },
+      { "genres": [9648],   "keywords": [10181, 33765] }
+    ],
+    "18": [
+      { "genres": [36],     "keywords": [818, 1778]    },
+      { "genres": [],       "keywords": [9882, 15067]  },
+      { "genres": [10751],  "keywords": [9715, 9882]   }
+    ],
+    "10749": [
+      { "genres": [35],     "keywords": [9748, 14601]  },
+      { "genres": [18],     "keywords": [10090, 158178]},
+      { "genres": [36],     "keywords": [818, 4379]    }
+    ],
+    "878": [
+      { "genres": [],       "keywords": [1201, 4379]   },
+      { "genres": [28],     "keywords": [1346, 10987]  },
+      { "genres": [],       "keywords": [9951, 310]    }
+    ],
+    "16": [
+      { "genres": [18],     "keywords": [9715, 10683]  },
+      { "genres": [18],     "keywords": [9882, 15067]  },
+      { "genres": [],       "keywords": [210024, 1734] }
+    ],
+    "53": [
+      { "genres": [28],     "keywords": [10086, 9951]  },
+      { "genres": [27],     "keywords": [10121, 165]   },
+      { "genres": [80],     "keywords": [9672, 10272]  }
+    ]
+  },
+  "base_params": {
+    "28":    { "genres": [28],    "min_votes": 500 },
+    "35":    { "genres": [35],    "min_votes": 400 },
+    "27":    { "genres": [27],    "min_votes": 300 },
+    "18":    { "genres": [18],    "min_votes": 500 },
+    "10749": { "genres": [10749], "min_votes": 300 },
+    "878":   { "genres": [878],   "min_votes": 400 },
+    "16":    { "genres": [16],    "min_votes": 300 },
+    "53":    { "genres": [53],    "min_votes": 400 }
+  }
+}
